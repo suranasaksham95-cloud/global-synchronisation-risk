@@ -1,0 +1,121 @@
+Source_Market,Target_Market,Source_Column,Target_Column,Lag_Months,Observations,Pearson_r,Spearman_rho,Sample_Scope
+Australian coal,South African coal,"Coal, Australian","Coal, South African **",0,411,0.697445628864352,0.582376856177186,train
+South African coal,Australian coal,"Coal, South African **","Coal, Australian",0,411,0.697445628864352,0.582376856177186,train
+European natural gas,Japanese LNG,"Natural gas, Europe","Liquefied natural gas, Japan",0,411,0.4332167926581206,0.3815859181861075,train
+Japanese LNG,European natural gas,"Liquefied natural gas, Japan","Natural gas, Europe",0,411,0.4332167926581206,0.3815859181861075,train
+Brent crude,Australian coal,"Crude oil, Brent","Coal, Australian",0,411,0.2047802581809633,0.22287621394592871,train
+Australian coal,Brent crude,"Coal, Australian","Crude oil, Brent",0,411,0.2047802581809633,0.22287621394592874,train
+South African coal,European natural gas,"Coal, South African **","Natural gas, Europe",0,411,0.17248635595071607,0.16542118445399115,train
+European natural gas,South African coal,"Natural gas, Europe","Coal, South African **",0,411,0.17248635595071604,0.16542118445399115,train
+US natural gas,South African coal,"Natural gas, US","Coal, South African **",0,411,0.16323056834232683,0.10603153568819518,train
+South African coal,US natural gas,"Coal, South African **","Natural gas, US",0,411,0.16323056834232683,0.10603153568819519,train
+Brent crude,South African coal,"Crude oil, Brent","Coal, South African **",0,411,0.1625892769743501,0.1682016595428164,train
+South African coal,Brent crude,"Coal, South African **","Crude oil, Brent",0,411,0.16258927697435008,0.1682016595428164,train
+Brent crude,US natural gas,"Crude oil, Brent","Natural gas, US",0,411,0.14038801378365284,0.16524750850364284,train
+US natural gas,Brent crude,"Natural gas, US","Crude oil, Brent",0,411,0.14038801378365284,0.1652475085036428,train
+US natural gas,Australian coal,"Natural gas, US","Coal, Australian",0,411,0.11399936848058205,0.11922706669876953,train
+Australian coal,US natural gas,"Coal, Australian","Natural gas, US",0,411,0.11399936848058204,0.11922706669876953,train
+European natural gas,Australian coal,"Natural gas, Europe","Coal, Australian",0,411,0.10501554343337037,0.03499714093167556,train
+Australian coal,European natural gas,"Coal, Australian","Natural gas, Europe",0,411,0.10501554343337036,0.034997140931675566,train
+Australian coal,Japanese LNG,"Coal, Australian","Liquefied natural gas, Japan",0,411,0.08950199286561306,0.03327149731361216,train
+Japanese LNG,Australian coal,"Liquefied natural gas, Japan","Coal, Australian",0,411,0.08950199286561306,0.03327149731361216,train
+South African coal,Japanese LNG,"Coal, South African **","Liquefied natural gas, Japan",0,411,0.08012069984477099,0.05813762302577478,train
+Japanese LNG,South African coal,"Liquefied natural gas, Japan","Coal, South African **",0,411,0.08012069984477099,0.05813762302577477,train
+US natural gas,Japanese LNG,"Natural gas, US","Liquefied natural gas, Japan",0,411,0.07523477500556232,0.06347395508857186,train
+Japanese LNG,US natural gas,"Liquefied natural gas, Japan","Natural gas, US",0,411,0.07523477500556232,0.06347395508857186,train
+European natural gas,US natural gas,"Natural gas, Europe","Natural gas, US",0,411,0.05614511578386444,0.12137480814095136,train
+US natural gas,European natural gas,"Natural gas, US","Natural gas, Europe",0,411,0.056145115783864434,0.12137480814095135,train
+Brent crude,European natural gas,"Crude oil, Brent","Natural gas, Europe",0,411,-0.003386564684462694,0.040859489858491214,train
+European natural gas,Brent crude,"Natural gas, Europe","Crude oil, Brent",0,411,-0.003386564684462694,0.04085948985849122,train
+Brent crude,Japanese LNG,"Crude oil, Brent","Liquefied natural gas, Japan",0,411,-0.08716824346145384,-0.06727264922825527,train
+Japanese LNG,Brent crude,"Liquefied natural gas, Japan","Crude oil, Brent",0,411,-0.08716824346145384,-0.06727264922825527,train
+South African coal,Australian coal,"Coal, South African **","Coal, Australian",1,410,0.33247777627241293,0.286290078005075,train
+Australian coal,South African coal,"Coal, Australian","Coal, South African **",1,410,0.28695766581551757,0.29351187640010906,train
+European natural gas,Japanese LNG,"Natural gas, Europe","Liquefied natural gas, Japan",1,410,0.25879981882439673,0.33622492584366914,train
+Japanese LNG,European natural gas,"Liquefied natural gas, Japan","Natural gas, Europe",1,410,0.19987523823705994,0.24409033884032508,train
+Brent crude,South African coal,"Crude oil, Brent","Coal, South African **",1,410,0.18454355145341647,0.12776373755258444,train
+South African coal,Japanese LNG,"Coal, South African **","Liquefied natural gas, Japan",1,410,0.18394786071836744,0.1512653423185642,train
+Australian coal,Japanese LNG,"Coal, Australian","Liquefied natural gas, Japan",1,410,0.18306921325413072,0.12973158113363542,train
+US natural gas,European natural gas,"Natural gas, US","Natural gas, Europe",1,410,0.1746795105517449,0.19289300018196015,train
+South African coal,European natural gas,"Coal, South African **","Natural gas, Europe",1,410,0.1594604985733867,0.13911201501566417,train
+Brent crude,Japanese LNG,"Crude oil, Brent","Liquefied natural gas, Japan",1,410,0.14336221196207893,0.2078481378394337,train
+Brent crude,Australian coal,"Crude oil, Brent","Coal, Australian",1,410,0.13077244782758454,0.09742815552167026,train
+US natural gas,Japanese LNG,"Natural gas, US","Liquefied natural gas, Japan",1,410,0.12597400098263145,0.14952791207288507,train
+US natural gas,Australian coal,"Natural gas, US","Coal, Australian",1,410,0.12552833105207126,0.08166941347796695,train
+Australian coal,European natural gas,"Coal, Australian","Natural gas, Europe",1,410,0.12163472173778614,0.10201474249796012,train
+US natural gas,South African coal,"Natural gas, US","Coal, South African **",1,410,0.11444323746619041,0.0875637006770947,train
+Brent crude,European natural gas,"Crude oil, Brent","Natural gas, Europe",1,410,0.09878647478580184,0.18162239455355816,train
+South African coal,Brent crude,"Coal, South African **","Crude oil, Brent",1,410,0.09648764691662305,0.09182441165380147,train
+Australian coal,Brent crude,"Coal, Australian","Crude oil, Brent",1,410,0.09397889590139706,0.09190823797645872,train
+Brent crude,US natural gas,"Crude oil, Brent","Natural gas, US",1,410,0.08881155557394921,0.06296803053092616,train
+European natural gas,South African coal,"Natural gas, Europe","Coal, South African **",1,410,0.07732887123799517,0.04752847318572201,train
+European natural gas,Australian coal,"Natural gas, Europe","Coal, Australian",1,410,0.07494369725427612,0.024275541322287864,train
+Japanese LNG,South African coal,"Liquefied natural gas, Japan","Coal, South African **",1,410,0.07043033686504149,0.011816044124133208,train
+Japanese LNG,Australian coal,"Liquefied natural gas, Japan","Coal, Australian",1,410,0.06703155634302209,-0.0485719738360856,train
+US natural gas,Brent crude,"Natural gas, US","Crude oil, Brent",1,410,0.05406982113780121,0.02621160313365493,train
+European natural gas,US natural gas,"Natural gas, Europe","Natural gas, US",1,410,0.01152422398572504,0.07545727749588697,train
+Japanese LNG,US natural gas,"Liquefied natural gas, Japan","Natural gas, US",1,410,0.011073993372022969,0.010120367714355606,train
+Australian coal,US natural gas,"Coal, Australian","Natural gas, US",1,410,0.0010669512927177507,0.032880604875384044,train
+Japanese LNG,Brent crude,"Liquefied natural gas, Japan","Crude oil, Brent",1,410,-0.014427841414091204,-0.03814678080053504,train
+South African coal,US natural gas,"Coal, South African **","Natural gas, US",1,410,-0.02681241194377051,0.026636927926176546,train
+European natural gas,Brent crude,"Natural gas, Europe","Crude oil, Brent",1,410,-0.04223390645179897,0.02828530764437574,train
+European natural gas,Japanese LNG,"Natural gas, Europe","Liquefied natural gas, Japan",2,409,0.23372763813822234,0.2759684258587949,train
+Japanese LNG,European natural gas,"Liquefied natural gas, Japan","Natural gas, Europe",2,409,0.22670427763146722,0.2949191734374162,train
+South African coal,Japanese LNG,"Coal, South African **","Liquefied natural gas, Japan",2,409,0.2226741696611386,0.17532053015275914,train
+US natural gas,Japanese LNG,"Natural gas, US","Liquefied natural gas, Japan",2,409,0.19880307063283267,0.2058184050640392,train
+Australian coal,Japanese LNG,"Coal, Australian","Liquefied natural gas, Japan",2,409,0.1899896527340548,0.12851686326480502,train
+Australian coal,South African coal,"Coal, Australian","Coal, South African **",2,409,0.1874236745156263,0.13990336421431931,train
+Brent crude,US natural gas,"Crude oil, Brent","Natural gas, US",2,409,0.17560793321329674,0.16723111208725566,train
+Australian coal,European natural gas,"Coal, Australian","Natural gas, Europe",2,409,0.17334519894650205,0.1537331821919104,train
+South African coal,European natural gas,"Coal, South African **","Natural gas, Europe",2,409,0.16358158611645562,0.15254916562134752,train
+Brent crude,Japanese LNG,"Crude oil, Brent","Liquefied natural gas, Japan",2,409,0.14660888282134404,0.1889758519470422,train
+South African coal,Australian coal,"Coal, South African **","Coal, Australian",2,409,0.13080472832226406,0.10738562132577312,train
+European natural gas,US natural gas,"Natural gas, Europe","Natural gas, US",2,409,0.12204335619656875,0.11213338061507644,train
+Australian coal,Brent crude,"Coal, Australian","Crude oil, Brent",2,409,0.11243000247945863,0.07149046606907944,train
+Brent crude,European natural gas,"Crude oil, Brent","Natural gas, Europe",2,409,0.1114798100374038,0.16791937347025682,train
+US natural gas,European natural gas,"Natural gas, US","Natural gas, Europe",2,409,0.10295138964487636,0.06725881978280047,train
+Brent crude,South African coal,"Crude oil, Brent","Coal, South African **",2,409,0.08845505284375693,0.04413504075682118,train
+South African coal,Brent crude,"Coal, South African **","Crude oil, Brent",2,409,0.08759419963891926,0.05622974830175561,train
+Brent crude,Australian coal,"Crude oil, Brent","Coal, Australian",2,409,0.06311774794243624,0.03136505864805096,train
+South African coal,US natural gas,"Coal, South African **","Natural gas, US",2,409,0.0624306827670332,0.11086299698830092,train
+Japanese LNG,US natural gas,"Liquefied natural gas, Japan","Natural gas, US",2,409,0.059939433567180136,0.051828464718721406,train
+Australian coal,US natural gas,"Coal, Australian","Natural gas, US",2,409,0.05313320471681932,0.028677209919759375,train
+European natural gas,South African coal,"Natural gas, Europe","Coal, South African **",2,409,0.0331798362590473,0.10395251146431689,train
+European natural gas,Australian coal,"Natural gas, Europe","Coal, Australian",2,409,0.02880613309669908,0.08237960926489396,train
+Japanese LNG,South African coal,"Liquefied natural gas, Japan","Coal, South African **",2,409,0.023007457177797185,0.021989151592641656,train
+Japanese LNG,Brent crude,"Liquefied natural gas, Japan","Crude oil, Brent",2,409,0.0009373178179283071,0.04398859195293129,train
+US natural gas,Australian coal,"Natural gas, US","Coal, Australian",2,409,-0.00723463212652547,-0.026056881643922482,train
+Japanese LNG,Australian coal,"Liquefied natural gas, Japan","Coal, Australian",2,409,-0.008609928123611395,-0.04880422184261111,train
+US natural gas,Brent crude,"Natural gas, US","Crude oil, Brent",2,409,-0.012096819956167097,-0.026015001948544315,train
+European natural gas,Brent crude,"Natural gas, Europe","Crude oil, Brent",2,409,-0.016051611137110355,0.009793607989576477,train
+US natural gas,South African coal,"Natural gas, US","Coal, South African **",2,409,-0.019954512346770977,-0.01284495536941341,train
+South African coal,Japanese LNG,"Coal, South African **","Liquefied natural gas, Japan",3,408,0.29638557334825594,0.23020445403725665,train
+Japanese LNG,European natural gas,"Liquefied natural gas, Japan","Natural gas, Europe",3,408,0.23649937302231833,0.2757698659848862,train
+European natural gas,Japanese LNG,"Natural gas, Europe","Liquefied natural gas, Japan",3,408,0.22644395355269442,0.29473463591026466,train
+Australian coal,Japanese LNG,"Coal, Australian","Liquefied natural gas, Japan",3,408,0.21084938143277232,0.1359127404254609,train
+South African coal,European natural gas,"Coal, South African **","Natural gas, Europe",3,408,0.1978549701765568,0.19184712373704849,train
+Australian coal,European natural gas,"Coal, Australian","Natural gas, Europe",3,408,0.19611020517153427,0.2044910232740631,train
+Brent crude,Japanese LNG,"Crude oil, Brent","Liquefied natural gas, Japan",3,408,0.195936564632055,0.14154748397613545,train
+Australian coal,South African coal,"Coal, Australian","Coal, South African **",3,408,0.19126193152315915,0.15206020539275936,train
+Brent crude,European natural gas,"Crude oil, Brent","Natural gas, Europe",3,408,0.17177439315950052,0.2574854024467982,train
+South African coal,Australian coal,"Coal, South African **","Coal, Australian",3,408,0.11164280248284036,0.10956027880411943,train
+Brent crude,South African coal,"Crude oil, Brent","Coal, South African **",3,408,0.10723025924895296,0.07707955947405956,train
+Brent crude,US natural gas,"Crude oil, Brent","Natural gas, US",3,408,0.10694696168206838,0.09818585423428874,train
+Australian coal,Brent crude,"Coal, Australian","Crude oil, Brent",3,408,0.0956435142748752,0.13298975062680787,train
+Japanese LNG,South African coal,"Liquefied natural gas, Japan","Coal, South African **",3,408,0.08653874827106872,0.022648945053655344,train
+Brent crude,Australian coal,"Crude oil, Brent","Coal, Australian",3,408,0.08457997659752725,0.03557403673935628,train
+US natural gas,European natural gas,"Natural gas, US","Natural gas, Europe",3,408,0.06731408769945359,0.12415765519193053,train
+Japanese LNG,Australian coal,"Liquefied natural gas, Japan","Coal, Australian",3,408,0.06464074173523647,0.022115638095796294,train
+US natural gas,Australian coal,"Natural gas, US","Coal, Australian",3,408,0.06130434653184881,0.007684472459260085,train
+US natural gas,Japanese LNG,"Natural gas, US","Liquefied natural gas, Japan",3,408,0.059976208792171894,0.042187833411001206,train
+South African coal,US natural gas,"Coal, South African **","Natural gas, US",3,408,0.04724030890488271,0.04217131241539598,train
+South African coal,Brent crude,"Coal, South African **","Crude oil, Brent",3,408,0.034063061553380285,0.07977205295131604,train
+European natural gas,South African coal,"Natural gas, Europe","Coal, South African **",3,408,0.02601108214122137,0.0691856734818323,train
+Australian coal,US natural gas,"Coal, Australian","Natural gas, US",3,408,0.019086408037755714,0.04135173447373552,train
+European natural gas,Australian coal,"Natural gas, Europe","Coal, Australian",3,408,0.007365864939356613,0.039898757763388464,train
+Japanese LNG,US natural gas,"Liquefied natural gas, Japan","Natural gas, US",3,408,0.006111887201027261,0.003169767816729001,train
+US natural gas,South African coal,"Natural gas, US","Coal, South African **",3,408,0.0028815146263576476,-0.048189107166386094,train
+Japanese LNG,Brent crude,"Liquefied natural gas, Japan","Crude oil, Brent",3,408,-0.022190988498845533,0.001162268029988793,train
+US natural gas,Brent crude,"Natural gas, US","Crude oil, Brent",3,408,-0.02245267035938508,-0.004247767596501062,train
+European natural gas,US natural gas,"Natural gas, Europe","Natural gas, US",3,408,-0.03354780234784642,-0.011088789589406749,train
+European natural gas,Brent crude,"Natural gas, Europe","Crude oil, Brent",3,408,-0.06848607483568049,0.006386732549515577,train

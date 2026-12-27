@@ -1,0 +1,309 @@
+{
+  "generated_at_utc": "2026-12-27 09:00 UTC",
+  "energy_info": {
+    "path": "C:\\Users\\Saksham\\Downloads\\GSR_Antigravity_Starter_Package_UPDATED\\GSR_Antigravity_Starter_Package\\GSR_Data\\processed\\energy_prices_clean.csv",
+    "raw_workbook_path": "C:\\Users\\Saksham\\Downloads\\GSR_Antigravity_Starter_Package_UPDATED\\GSR_Antigravity_Starter_Package\\GSR_Data\\raw\\world_bank_energy_prices.xlsx",
+    "raw_workbook_exists": true,
+    "existed_before": true,
+    "regenerated": false,
+    "generation_log": "Existing file found; regeneration skipped."
+  },
+  "energy_validation": {
+    "rows": 803,
+    "columns": 72,
+    "date_min": "1960-01-01",
+    "date_max": "2026-11-01",
+    "invalid_dates": 0,
+    "duplicate_dates": 0,
+    "duplicate_rows": 0,
+    "duplicate_columns": 0,
+    "is_chronological": true,
+    "month_gaps": [],
+    "non_numeric_price_columns": [],
+    "total_missing_cells": 6426,
+    "columns_with_missing_values": 25,
+    "negative_value_columns": {},
+    "infinite_value_columns": {},
+    "dtype_summary": {
+      "float64": 57,
+      "int64": 14,
+      "datetime64[us]": 1
+    },
+    "missing_selected_markets": [],
+    "selected_market_coverage": [
+      {
+        "key": "Brent",
+        "column": "Crude oil, Brent",
+        "available_months": 803,
+        "missing_months": 0,
+        "coverage_pct": 100.0,
+        "first_date": "1960-01-01",
+        "last_date": "2026-11-01",
+        "dtype": "float64"
+      },
+      {
+        "key": "US_Gas",
+        "column": "Natural gas, US",
+        "available_months": 803,
+        "missing_months": 0,
+        "coverage_pct": 100.0,
+        "first_date": "1960-01-01",
+        "last_date": "2026-11-01",
+        "dtype": "float64"
+      },
+      {
+        "key": "Europe_Gas",
+        "column": "Natural gas, Europe",
+        "available_months": 803,
+        "missing_months": 0,
+        "coverage_pct": 100.0,
+        "first_date": "1960-01-01",
+        "last_date": "2026-11-01",
+        "dtype": "float64"
+      },
+      {
+        "key": "Australia_Coal",
+        "column": "Coal, Australian",
+        "available_months": 683,
+        "missing_months": 120,
+        "coverage_pct": 85.06,
+        "first_date": "1970-01-01",
+        "last_date": "2026-11-01",
+        "dtype": "float64"
+      },
+      {
+        "key": "South_Africa_Coal",
+        "column": "Coal, South African **",
+        "available_months": 515,
+        "missing_months": 288,
+        "coverage_pct": 64.13,
+        "first_date": "1984-01-01",
+        "last_date": "2026-11-01",
+        "dtype": "float64"
+      },
+      {
+        "key": "Japan_LNG",
+        "column": "Liquefied natural gas, Japan",
+        "available_months": 599,
+        "missing_months": 204,
+        "coverage_pct": 74.6,
+        "first_date": "1977-01-01",
+        "last_date": "2026-11-01",
+        "dtype": "float64"
+      }
+    ],
+    "common_6_market_return_months": 514,
+    "common_6_market_return_start": "1984-02-01",
+    "common_6_market_return_end": "2026-11-01"
+  },
+  "world_bank_status": {
+    "Energy_Dependency": {
+      "code": "EG.IMP.CONS.ZS",
+      "status": "available",
+      "source_mode": "cached_raw",
+      "raw_file": "C:\\Users\\Saksham\\Downloads\\GSR_Antigravity_Starter_Package_UPDATED\\GSR_Antigravity_Starter_Package\\GSR_Data\\raw\\world_bank_indicators\\EG.IMP.CONS.ZS_IND_JPN_ZAF.json",
+      "records_returned": 75,
+      "non_null_observations": 75,
+      "countries_with_data": [
+        "IND",
+        "JPN",
+        "ZAF"
+      ],
+      "year_min": 2000,
+      "year_max": 2024,
+      "country_coverage": {
+        "IND": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "JPN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "ZAF": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        }
+      },
+      "error": null
+    },
+    "Manufacturing": {
+      "code": "NV.IND.MANF.KN",
+      "status": "available",
+      "source_mode": "cached_raw",
+      "raw_file": "C:\\Users\\Saksham\\Downloads\\GSR_Antigravity_Starter_Package_UPDATED\\GSR_Antigravity_Starter_Package\\GSR_Data\\raw\\world_bank_indicators\\NV.IND.MANF.KN_IND_JPN_ZAF.json",
+      "records_returned": 75,
+      "non_null_observations": 75,
+      "countries_with_data": [
+        "IND",
+        "JPN",
+        "ZAF"
+      ],
+      "year_min": 2000,
+      "year_max": 2024,
+      "country_coverage": {
+        "IND": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "JPN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "ZAF": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        }
+      },
+      "error": null
+    },
+    "Agriculture": {
+      "code": "NV.AGR.TOTL.KN",
+      "status": "available",
+      "source_mode": "cached_raw",
+      "raw_file": "C:\\Users\\Saksham\\Downloads\\GSR_Antigravity_Starter_Package_UPDATED\\GSR_Antigravity_Starter_Package\\GSR_Data\\raw\\world_bank_indicators\\NV.AGR.TOTL.KN_IND_JPN_ZAF.json",
+      "records_returned": 75,
+      "non_null_observations": 75,
+      "countries_with_data": [
+        "IND",
+        "JPN",
+        "ZAF"
+      ],
+      "year_min": 2000,
+      "year_max": 2024,
+      "country_coverage": {
+        "IND": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "JPN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "ZAF": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        }
+      },
+      "error": null
+    },
+    "Transportation": {
+      "code": "NV.SRV.TRAN.KN",
+      "status": "unavailable",
+      "source_mode": "cached_raw",
+      "raw_file": "C:\\Users\\Saksham\\Downloads\\GSR_Antigravity_Starter_Package_UPDATED\\GSR_Antigravity_Starter_Package\\GSR_Data\\raw\\world_bank_indicators\\NV.SRV.TRAN.KN_IND_JPN_ZAF.json",
+      "records_returned": 0,
+      "non_null_observations": 0,
+      "countries_with_data": [],
+      "year_min": null,
+      "year_max": null,
+      "country_coverage": {
+        "IND": {
+          "non_null_years": 0,
+          "missing_years": 0,
+          "year_min": null,
+          "year_max": null,
+          "missing_year_list": []
+        },
+        "JPN": {
+          "non_null_years": 0,
+          "missing_years": 0,
+          "year_min": null,
+          "year_max": null,
+          "missing_year_list": []
+        },
+        "ZAF": {
+          "non_null_years": 0,
+          "missing_years": 0,
+          "year_min": null,
+          "year_max": null,
+          "missing_year_list": []
+        }
+      },
+      "error": null
+    }
+  },
+  "world_bank_validation": {
+    "long_rows": 225,
+    "wide_rows": 75,
+    "countries": [
+      "IND",
+      "JPN",
+      "ZAF"
+    ],
+    "duplicate_long_keys": 0,
+    "duplicate_wide_keys": 0,
+    "invalid_years": 0,
+    "infinite_values": 0,
+    "missing_by_indicator_in_wide": {
+      "Energy_Dependency": 0,
+      "Manufacturing": 0,
+      "Agriculture": 0,
+      "Transportation": 75
+    },
+    "complete_required_level_rows": 75,
+    "complete_required_years": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "lagged_model_eligible_rows": 69,
+    "lagged_model_year_min": 2002,
+    "lagged_model_year_max": 2024,
+    "lagged_model_rows_by_country": {
+      "IND": 23,
+      "JPN": 23,
+      "ZAF": 23
+    }
+  },
+  "sufficient_for_modelling": true
+}

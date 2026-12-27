@@ -1,0 +1,330 @@
+{
+  "saved_at_utc": "2026-12-27 09:11 UTC",
+  "model_count": 14,
+  "models": [
+    {
+      "file": "Agriculture__Baseline.joblib",
+      "sector": "Agriculture",
+      "model_name": "Baseline",
+      "track": "Original_Reproducibility",
+      "target": "Agriculture_Growth",
+      "numeric_features": [
+        "Previous_Agriculture_Growth"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 4.294525,
+      "train_rmse": 5.761126,
+      "uncalibrated_resid_p10": -7.56727,
+      "uncalibrated_resid_p90": 6.510125
+    },
+    {
+      "file": "Agriculture__Exposure_Aware.joblib",
+      "sector": "Agriculture",
+      "model_name": "Exposure_Aware",
+      "track": "Original_Reproducibility",
+      "target": "Agriculture_Growth",
+      "numeric_features": [
+        "Previous_Agriculture_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Shocks"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 4.250254,
+      "train_rmse": 5.723137,
+      "uncalibrated_resid_p10": -7.819879,
+      "uncalibrated_resid_p90": 6.058776
+    },
+    {
+      "file": "Agriculture__Synchronisation_Aware.joblib",
+      "sector": "Agriculture",
+      "model_name": "Synchronisation_Aware",
+      "track": "Original_Reproducibility",
+      "target": "Agriculture_Growth",
+      "numeric_features": [
+        "Previous_Agriculture_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Shocks",
+        "Previous_Year_Multi_Shocks",
+        "Previous_Year_Average_Shocks"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 4.220873,
+      "train_rmse": 5.637917,
+      "uncalibrated_resid_p10": -6.986366,
+      "uncalibrated_resid_p90": 5.673632
+    },
+    {
+      "file": "Agriculture__Family_Aware.joblib",
+      "sector": "Agriculture",
+      "model_name": "Family_Aware",
+      "track": "Original_Reproducibility",
+      "target": "Agriculture_Growth",
+      "numeric_features": [
+        "Previous_Agriculture_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Shocks",
+        "Previous_Oil_Shock_Months",
+        "Previous_Gas_Shock_Months",
+        "Previous_Coal_Shock_Months",
+        "Previous_Multi_Family_Shock_Months",
+        "Previous_All_3_Family_Shock_Months"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 4.173612,
+      "train_rmse": 5.668839,
+      "uncalibrated_resid_p10": -7.778277,
+      "uncalibrated_resid_p90": 6.043622
+    },
+    {
+      "file": "Agriculture__Ext_Volatility_Aware.joblib",
+      "sector": "Agriculture",
+      "model_name": "Ext_Volatility_Aware",
+      "track": "Controlled_Extension",
+      "target": "Agriculture_Growth",
+      "numeric_features": [
+        "Previous_Agriculture_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Energy_Volatility"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 4.258896,
+      "train_rmse": 5.752347,
+      "uncalibrated_resid_p10": -7.848383,
+      "uncalibrated_resid_p90": 6.171696
+    },
+    {
+      "file": "Agriculture__Ext_Persistence_Aware.joblib",
+      "sector": "Agriculture",
+      "model_name": "Ext_Persistence_Aware",
+      "track": "Controlled_Extension",
+      "target": "Agriculture_Growth",
+      "numeric_features": [
+        "Previous_Agriculture_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Shocks",
+        "Previous_Year_Shock_Persistence",
+        "Lag2_Year_Shocks"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 4.293314,
+      "train_rmse": 5.608798,
+      "uncalibrated_resid_p10": -7.84191,
+      "uncalibrated_resid_p90": 5.66808
+    },
+    {
+      "file": "Agriculture__Ext_Cooccurrence_4Bucket.joblib",
+      "sector": "Agriculture",
+      "model_name": "Ext_Cooccurrence_4Bucket",
+      "track": "Controlled_Extension",
+      "target": "Agriculture_Growth",
+      "numeric_features": [
+        "Previous_Agriculture_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Mean_4Bucket_GSR",
+        "Previous_Year_Cooccurrence_Rate"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 4.249399,
+      "train_rmse": 5.728008,
+      "uncalibrated_resid_p10": -7.523896,
+      "uncalibrated_resid_p90": 6.24053
+    },
+    {
+      "file": "Manufacturing__Baseline.joblib",
+      "sector": "Manufacturing",
+      "model_name": "Baseline",
+      "track": "Original_Reproducibility",
+      "target": "Manufacturing_Growth",
+      "numeric_features": [
+        "Previous_Manufacturing_Growth"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 3.44815,
+      "train_rmse": 4.908942,
+      "uncalibrated_resid_p10": -5.73613,
+      "uncalibrated_resid_p90": 4.494047
+    },
+    {
+      "file": "Manufacturing__Exposure_Aware.joblib",
+      "sector": "Manufacturing",
+      "model_name": "Exposure_Aware",
+      "track": "Original_Reproducibility",
+      "target": "Manufacturing_Growth",
+      "numeric_features": [
+        "Previous_Manufacturing_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Shocks"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 3.438297,
+      "train_rmse": 4.854258,
+      "uncalibrated_resid_p10": -5.566735,
+      "uncalibrated_resid_p90": 4.436875
+    },
+    {
+      "file": "Manufacturing__Synchronisation_Aware.joblib",
+      "sector": "Manufacturing",
+      "model_name": "Synchronisation_Aware",
+      "track": "Original_Reproducibility",
+      "target": "Manufacturing_Growth",
+      "numeric_features": [
+        "Previous_Manufacturing_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Shocks",
+        "Previous_Year_Multi_Shocks",
+        "Previous_Year_Average_Shocks"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 3.309282,
+      "train_rmse": 4.760225,
+      "uncalibrated_resid_p10": -5.972602,
+      "uncalibrated_resid_p90": 4.306607
+    },
+    {
+      "file": "Manufacturing__Family_Aware.joblib",
+      "sector": "Manufacturing",
+      "model_name": "Family_Aware",
+      "track": "Original_Reproducibility",
+      "target": "Manufacturing_Growth",
+      "numeric_features": [
+        "Previous_Manufacturing_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Shocks",
+        "Previous_Oil_Shock_Months",
+        "Previous_Gas_Shock_Months",
+        "Previous_Coal_Shock_Months",
+        "Previous_Multi_Family_Shock_Months",
+        "Previous_All_3_Family_Shock_Months"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 3.188761,
+      "train_rmse": 4.402113,
+      "uncalibrated_resid_p10": -5.991638,
+      "uncalibrated_resid_p90": 4.938425
+    },
+    {
+      "file": "Manufacturing__Ext_Volatility_Aware.joblib",
+      "sector": "Manufacturing",
+      "model_name": "Ext_Volatility_Aware",
+      "track": "Controlled_Extension",
+      "target": "Manufacturing_Growth",
+      "numeric_features": [
+        "Previous_Manufacturing_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Energy_Volatility"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 3.451107,
+      "train_rmse": 4.841575,
+      "uncalibrated_resid_p10": -5.64361,
+      "uncalibrated_resid_p90": 4.494435
+    },
+    {
+      "file": "Manufacturing__Ext_Persistence_Aware.joblib",
+      "sector": "Manufacturing",
+      "model_name": "Ext_Persistence_Aware",
+      "track": "Controlled_Extension",
+      "target": "Manufacturing_Growth",
+      "numeric_features": [
+        "Previous_Manufacturing_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Shocks",
+        "Previous_Year_Shock_Persistence",
+        "Lag2_Year_Shocks"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 3.460485,
+      "train_rmse": 4.849866,
+      "uncalibrated_resid_p10": -5.616924,
+      "uncalibrated_resid_p90": 4.497723
+    },
+    {
+      "file": "Manufacturing__Ext_Cooccurrence_4Bucket.joblib",
+      "sector": "Manufacturing",
+      "model_name": "Ext_Cooccurrence_4Bucket",
+      "track": "Controlled_Extension",
+      "target": "Manufacturing_Growth",
+      "numeric_features": [
+        "Previous_Manufacturing_Growth",
+        "Previous_Energy_Dependency",
+        "Previous_Year_Mean_4Bucket_GSR",
+        "Previous_Year_Cooccurrence_Rate"
+      ],
+      "categorical_features": [
+        "Country"
+      ],
+      "alpha": 1.0,
+      "train_period": "2002-2024",
+      "train_rows": 69,
+      "train_mae": 3.260721,
+      "train_rmse": 4.685837,
+      "uncalibrated_resid_p10": -5.95131,
+      "uncalibrated_resid_p90": 4.578122
+    }
+  ]
+}

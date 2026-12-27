@@ -1,0 +1,7 @@
+Energy_Market,Column_Name,Training_95th_Pct_Threshold,Train_Shock_Months,Test_Shock_Months
+Brent crude,"Crude oil, Brent",13.133455629442782,21,9
+US natural gas,"Natural gas, US",24.56782606112811,21,11
+European natural gas,"Natural gas, Europe",8.870580007867467,21,32
+Australian coal,"Coal, Australian",10.065359477124192,21,15
+South African coal,"Coal, South African **",10.419214013350352,21,12
+Japanese LNG,"Liquefied natural gas, Japan",6.111288945795989,21,21

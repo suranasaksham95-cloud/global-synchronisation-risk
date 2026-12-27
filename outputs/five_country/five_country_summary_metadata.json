@@ -1,0 +1,385 @@
+{
+  "generated_at_utc": "2026-12-27 10:22 UTC",
+  "coverage": {
+    "Energy_Dependency": {
+      "code": "EG.IMP.CONS.ZS",
+      "status": "available",
+      "source_url": "https://api.worldbank.org/v2/country/IND;JPN;ZAF;CHN;USA/indicator/EG.IMP.CONS.ZS?date=2000:2024&format=json&per_page=2000",
+      "non_null_observations": 125,
+      "expected_observations": 125,
+      "year_min": 2000,
+      "year_max": 2024,
+      "per_country": {
+        "IND": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "JPN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "ZAF": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "CHN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "USA": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        }
+      },
+      "error": null
+    },
+    "Manufacturing": {
+      "code": "NV.IND.MANF.KN",
+      "status": "available",
+      "source_url": "https://api.worldbank.org/v2/country/IND;JPN;ZAF;CHN;USA/indicator/NV.IND.MANF.KN?date=2000:2024&format=json&per_page=2000",
+      "non_null_observations": 100,
+      "expected_observations": 125,
+      "year_min": 2000,
+      "year_max": 2024,
+      "per_country": {
+        "IND": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "JPN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "ZAF": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "CHN": {
+          "non_null_years": 0,
+          "missing_years": 25,
+          "year_min": null,
+          "year_max": null,
+          "missing_year_list": [
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ]
+        },
+        "USA": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        }
+      },
+      "error": null
+    },
+    "Agriculture": {
+      "code": "NV.AGR.TOTL.KN",
+      "status": "available",
+      "source_url": "https://api.worldbank.org/v2/country/IND;JPN;ZAF;CHN;USA/indicator/NV.AGR.TOTL.KN?date=2000:2024&format=json&per_page=2000",
+      "non_null_observations": 125,
+      "expected_observations": 125,
+      "year_min": 2000,
+      "year_max": 2024,
+      "per_country": {
+        "IND": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "JPN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "ZAF": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "CHN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "USA": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        }
+      },
+      "error": null
+    },
+    "GDP_Growth": {
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "status": "available",
+      "source_url": "https://api.worldbank.org/v2/country/IND;JPN;ZAF;CHN;USA/indicator/NY.GDP.MKTP.KD.ZG?date=2000:2024&format=json&per_page=2000",
+      "non_null_observations": 125,
+      "expected_observations": 125,
+      "year_min": 2000,
+      "year_max": 2024,
+      "per_country": {
+        "IND": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "JPN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "ZAF": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "CHN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "USA": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        }
+      },
+      "error": null
+    },
+    "CPI_Inflation": {
+      "code": "FP.CPI.TOTL.ZG",
+      "status": "available",
+      "source_url": "https://api.worldbank.org/v2/country/IND;JPN;ZAF;CHN;USA/indicator/FP.CPI.TOTL.ZG?date=2000:2024&format=json&per_page=2000",
+      "non_null_observations": 125,
+      "expected_observations": 125,
+      "year_min": 2000,
+      "year_max": 2024,
+      "per_country": {
+        "IND": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "JPN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "ZAF": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "CHN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "USA": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        }
+      },
+      "error": null
+    },
+    "Energy_Use_Per_Capita": {
+      "code": "EG.USE.PCAP.KG.OE",
+      "status": "available",
+      "source_url": "https://api.worldbank.org/v2/country/IND;JPN;ZAF;CHN;USA/indicator/EG.USE.PCAP.KG.OE?date=2000:2024&format=json&per_page=2000",
+      "non_null_observations": 125,
+      "expected_observations": 125,
+      "year_min": 2000,
+      "year_max": 2024,
+      "per_country": {
+        "IND": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "JPN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "ZAF": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "CHN": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        },
+        "USA": {
+          "non_null_years": 25,
+          "missing_years": 0,
+          "year_min": 2000,
+          "year_max": 2024,
+          "missing_year_list": []
+        }
+      },
+      "error": null
+    },
+    "Transportation": {
+      "code": "NV.SRV.TRAN.KN",
+      "status": "unavailable",
+      "source_url": "https://api.worldbank.org/v2/country/IND;JPN;ZAF;CHN;USA/indicator/NV.SRV.TRAN.KN?date=2000:2024&format=json&per_page=2000",
+      "non_null_observations": 0,
+      "expected_observations": 125,
+      "year_min": null,
+      "year_max": null,
+      "per_country": {
+        "IND": {
+          "non_null_years": 0,
+          "missing_years": 0,
+          "year_min": null,
+          "year_max": null,
+          "missing_year_list": []
+        },
+        "JPN": {
+          "non_null_years": 0,
+          "missing_years": 0,
+          "year_min": null,
+          "year_max": null,
+          "missing_year_list": []
+        },
+        "ZAF": {
+          "non_null_years": 0,
+          "missing_years": 0,
+          "year_min": null,
+          "year_max": null,
+          "missing_year_list": []
+        },
+        "CHN": {
+          "non_null_years": 0,
+          "missing_years": 0,
+          "year_min": null,
+          "year_max": null,
+          "missing_year_list": []
+        },
+        "USA": {
+          "non_null_years": 0,
+          "missing_years": 0,
+          "year_min": null,
+          "year_max": null,
+          "missing_year_list": []
+        }
+      },
+      "error": null
+    }
+  },
+  "experiment": {
+    "train_rows": 64,
+    "test_rows": 28,
+    "total_panel_rows": 92,
+    "countries_in_panel": [
+      "IND",
+      "JPN",
+      "USA",
+      "ZAF"
+    ],
+    "countries_in_test": [
+      "IND",
+      "JPN",
+      "USA",
+      "ZAF"
+    ],
+    "year_min": 2002,
+    "year_max": 2024,
+    "rows_by_country": {
+      "IND": 23,
+      "JPN": 23,
+      "USA": 23,
+      "ZAF": 23
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Comparison,Reference_Model,Candidate_Model,Matched_Observations,Mean_Improvement_MAE,Median_Improvement_MAE,Wins,Losses,Ties,Win_Rate_Percent
+Baseline_vs_Ext_Volatility_Aware,Baseline,Ext_Volatility_Aware,42,-0.13152916880358723,0.0746834326810879,22,20,0,52.38
+Baseline_vs_Ext_Persistence_Aware,Baseline,Ext_Persistence_Aware,42,-0.8719594789654562,-0.5767370559760074,20,22,0,47.62
+Baseline_vs_Ext_Cooccurrence_4Bucket,Baseline,Ext_Cooccurrence_4Bucket,42,-0.7276748948269594,-0.5776317671497291,16,26,0,38.1

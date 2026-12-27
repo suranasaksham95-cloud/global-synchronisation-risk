@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --navy: #0f1e36;
+  --accent: #0e7490;
+  --border: #e2e8f0;
+  --muted: #64748b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--navy);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .gsr-card {
+    @apply bg-white border border-slate-200 rounded-xl shadow-sm;
+  }
+  .gsr-section-heading {
+    @apply text-xl font-semibold tracking-tight text-navy-900;
+  }
+  .gsr-badge-verified {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-800 border border-emerald-200;
+  }
+  .gsr-badge-caution {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-50 text-amber-800 border border-amber-200;
+  }
+  .gsr-badge-unavailable {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-rose-50 text-rose-800 border border-rose-200;
+  }
+  .gsr-table-th {
+    @apply px-3.5 py-2.5 text-left text-xs font-semibold uppercase tracking-wider text-slate-500 bg-slate-50 border-b border-slate-200 whitespace-nowrap;
+  }
+  .gsr-table-td {
+    @apply px-3.5 py-2.5 text-sm text-slate-700 border-b border-slate-100 whitespace-nowrap;
+  }
+}

@@ -1,0 +1,6 @@
+Comparison,Reference_Model,Candidate_Model,Matched_Observations,Mean_Improvement_MAE,Median_Improvement_MAE,Wins,Losses,Ties,Win_Rate_Percent
+Baseline_vs_Exposure_Aware,Baseline,Exposure_Aware,42,-0.011023665479900233,-0.056752358113147494,19,23,0,45.24
+Baseline_vs_Synchronisation_Aware,Baseline,Synchronisation_Aware,42,-0.5874584947849981,-0.3802274860040844,16,26,0,38.1
+Baseline_vs_Family_Aware,Baseline,Family_Aware,42,-0.8296129078243274,-0.32623698540167245,19,23,0,45.24
+Exposure_Aware_vs_Synchronisation_Aware,Exposure_Aware,Synchronisation_Aware,42,-0.5764348293050978,-0.005223486005689892,20,22,0,47.62
+Exposure_Aware_vs_Family_Aware,Exposure_Aware,Family_Aware,42,-0.8185892423444272,-0.3416082011014909,19,23,0,45.24
