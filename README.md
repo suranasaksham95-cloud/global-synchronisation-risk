@@ -1,6 +1,38 @@
-# GSR — Global Synchronisation Risk Intelligence Platform
+# GSR — Global Synchronization Risk Intelligence Platform
 
 **Tagline:** *Understanding Global Energy Disruptions and Economic Vulnerability.*
+## Current Release: Version 3.0.0
+
+**Project:** Global Synchronisation Risk Intelligence Platform  
+**Version:** 3.0.0  
+**Status:** Research and Development / Deployment  
+**Repository:** [GitHub Repository](https://github.com/suranasaksham95-cloud/global-synchronisation-risk)
+
+### Version 3.0 Overview
+
+Version 3.0 represents the expanded development of the Global Synchronisation Risk (GSR) Intelligence Platform.
+
+This release brings together the preserved original research, expanded five-country analysis, machine-learning pipeline, experimental evidence, and a full-stack application architecture.
+
+### Main Components
+
+- **Research & Data:** Original research documentation, experimental evidence, and country-level datasets.
+- **Machine Learning:** GSR modelling pipeline and persisted model outputs.
+- **Backend:** FastAPI-based API for accessing model and analytical functionality.
+- **Frontend:** Next.js-based interactive research website.
+- **Dashboard:** Streamlit-based research interface.
+- **Documentation:** Research methodology, development instructions, and deployment guidance.
+
+### Technology Stack
+
+Python, Pandas, NumPy, Scikit-learn, FastAPI, Streamlit, Next.js, React, TypeScript, and GitHub.
+
+### Important Research Note
+
+The platform is designed to preserve original research evidence and maintain transparency in its empirical findings. Model outputs and analytical results should be interpreted within the documented research scope and limitations.
+
+
+
 
 A standalone, full-stack AI research intelligence website (`Next.js` + `FastAPI`) and local research workbench (`Streamlit`) built around the preserved **Global Synchronisation Risk (GSR)** Python machine-learning pipeline.
 
